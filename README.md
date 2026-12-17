@@ -8,7 +8,7 @@ Me gusta trabajar sobre datos reales y desprolijos para transformar planillas cr
 
 * **Ubicación:** Salto, Uruguay
 * **Herramientas principales:** Excel · SQL · Power BI (Power Query / DAX) · Python
-* **Contacto / Perfil:** `[Agregá aquí tu enlace de LinkedIn, GitHub o correo]`
+* **Contacto / Perfil:** correo:valentinoestevez11@hotmail.com
 
 ---
 
